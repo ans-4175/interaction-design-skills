@@ -14,6 +14,7 @@ For every screen or component that shows data or runs async work, decide what ea
 | **Error (recoverable)** | Retry? Is the user's input kept? |
 | **Error (fatal / not found)** | A path back? |
 | **No permission** | Why, and how to get access? |
+| **Full / sold out** | Does the main action switch to something useful (join the waitlist, next date)? Does it say what happens after joining? What if the last slot goes during checkout? |
 | **Offline / stale** | Is the stale data marked? What happens to queued actions? |
 | **Submitting** | Is double submit prevented? Can it be cancelled? |
 | **Disabled** | Is the reason given? |

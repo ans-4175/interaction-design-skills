@@ -32,6 +32,7 @@ Start from the user's situation, not from the list of laws:
 | "Users don't find X" | Jakob (convention), scent/wayfinding, serial position, von Restorff |
 | User does work the system could do | Tesler, Postel, recognition over recall |
 | Feels slow | Doherty, loading ladder, optimistic UI |
+| Result feels untrustworthy (too fast, AI-made) | Show the work with real stages, visibility of status |
 | Errors, data loss, frustration | Error hierarchy, Norman constraints, undo over confirm |
 | Unclear what happened after an action | Feedback, visibility of system status, gulf of evaluation |
 | Multi-step / long tasks | Goal-gradient, Zeigarnik (with autosave), Peak-End |

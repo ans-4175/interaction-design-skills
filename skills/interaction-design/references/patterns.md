@@ -30,6 +30,10 @@ Order of preference: **prevent → detect → communicate → recover**.
 | 0.4–1s | A subtle indicator, or a skeleton if the layout is known |
 | 1–10s | A skeleton for content; a spinner with a label for actions; determinate progress if the work is measurable |
 | >10s | Progress plus an estimate, the option to cancel or run in the background, and a notification when done |
+- **Show the work** when the result is high-stakes or hard to verify (search across sources, audits, AI answers): replace the spinner with the real stages and counts ("Checking 42 sources"), ticked off as each one finishes.
+  - Drive the stages from actual progress events. Never invent steps or add delay; if the result is ready, show it.
+  - Keep a short "what was checked" beside the result, so a fast answer earns the same trust.
+  - If a stage fails, say which one and what the result is missing.
 - Use a skeleton when you know the layout; use a spinner for an unknown result or an action.
 - Use optimistic UI when the result is predictable and easy to roll back. Roll back visibly if it fails.
 - Avoid layout shift. Keep scroll position on refresh. Show one loading indicator per region, never several competing ones.
@@ -87,6 +91,7 @@ Order of preference: **prevent → detect → communicate → recover**.
   - An empty product makes no sense: sample data, clearly labelled and easy to clear.
   - A complex tool: contextual hints on first use.
   - A product tour: 3–5 steps at most, dismissable at any time.
+- **Try before sign-up:** let users complete the core action once as a guest, then ask for an account when there is something to save. Carry their work through sign-up, and warn up front if it will not be kept. Exception: products that are private by nature (banking, email).
 - **An empty state** says what belongs here, gives one clear first action, and optionally previews what the populated state looks like. Never show an empty table with headers and nothing else.
 - Returning users after a long gap need re-orientation too.
 

@@ -9,6 +9,8 @@
   - Goal-gradient effect (Hull; Kivetz et al.)
   - Tufte (data-ink, small multiples)
   - WCAG 2.2 target size and contrast
+  - Buell and Norton (2011), the labor illusion (showing real work while loading): https://doi.org/10.1287/mnsc.1110.1376
+  - Nielsen Norman Group, login walls: https://www.nngroup.com/articles/login-walls/
 
 The original MIT license text is kept in `LICENSE-designer-skills` (required for adapted portions).
 - Service blueprint, experience and journey mapping adapted from designer-skills ux-strategy/service-blueprint, experience-map and design-research/journey-map (Kalbach, *Mapping Experiences*).
